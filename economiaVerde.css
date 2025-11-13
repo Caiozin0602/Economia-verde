@@ -1,0 +1,57 @@
+/* Página 2 */
+
+.economia-container{
+    background-color: #00500a;
+    font-size: 30px;
+    padding: 50px 80px;
+    color:#fbf1e7 ;
+    
+}
+
+#eco_info{
+    padding-top: 40px;
+    display: flex;
+    gap: 300px;
+    
+}
+
+.economia-container h2{
+    color: #98bf61;
+    font-size: 60px;
+}
+
+
+#eco_texto{
+    width: 400px;
+    padding-top: 30px;
+    font-size: 35px;
+}
+
+#eco_img{
+    background-color: #98bf61;
+    width: 350px;
+    height: 400px;
+    border-radius: 10px;
+    margin-left: 90px;
+    color: #98bf61;
+    background-image: url(img/eco_mundo-removebg-preview.png);
+    background-position: center;
+}
+
+/* Pagina 2 da economia verde */
+
+#eco_pilar{
+    background-color: #98bf61;
+    color: #00500a;
+    font-size: 30px;
+}
+
+.pilares_eco{
+    width: 300px;
+    height: 70px;
+    background-color: #00500a;
+    color: #fbf1e7;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 20px;
+}

@@ -1,0 +1,16 @@
+/*Fonts*/
+@font-face {
+    font-family: 'pagkaki';
+    src: url('./fonts/pagkaki/PAGKAKI-Regular.woff') format('woff');
+}
+@font-face {
+    font-family: 'bantayog';
+    src: url('./fonts/bantayog/Bantayog-Regular.woff') format('woff');
+}
+
+/*PRESET BASICO*/
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}

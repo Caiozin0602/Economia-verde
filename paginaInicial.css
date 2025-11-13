@@ -1,0 +1,72 @@
+/*Pagina inicial*/
+body{
+    font-family: 'bantayog';
+}
+header{
+    background-color: #98bf61;
+}
+#cabecalho{
+    display: flex;
+    justify-items: center;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5vh;
+    height: 5vh;
+}
+#cabecalho div h1{
+    color: #fbf1e7;
+}
+#cabecalho div a{
+    color: #fbf1e7;
+    text-decoration: none;
+    font-size: 22px;
+}
+#cabecalho_a{
+    display: flex;
+    gap: 50px;
+    margin-right: 20px;
+}
+.pg_inicial{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+    grid-template-areas: 
+    "titulo_inicial foto_inicial"
+    ;
+    height: 90vh;
+    background-color: #98bf61;
+}
+.titulo_inicial{
+    
+    grid-area: "titulo_inicial";
+    margin-top: 100px;
+    font-size: 30px;
+    text-align: start;
+    margin-left: 80px;
+    width: 390px;
+    color: #00500a;
+}
+.foto_inicial{
+    grid-area: "foto_inicial";
+}
+.foto_inicial img{
+    height: 490px;
+    margin-left: 60px;
+}
+.rodape_inicial{
+    margin-left: 70px;
+}
+.rodape_inicial img{
+    height: 70px;
+}
+
+#saiba_mais{
+    border-radius: 10px;
+    background-color: #00500a;
+    height: 40px;
+    color: #fbf1e7;
+    width: 120px;
+    border: none;
+    margin-top: 30px;
+    font-size: 17px;
+}
